@@ -1,23 +1,7 @@
 <?php
-script('gpxedit', 'leaflet');
-script('gpxedit', 'L.Control.MousePosition');
-script('gpxedit', 'Control.Geocoder');
-script('gpxedit', 'ActiveLayers');
-script('gpxedit', 'Control.MiniMap');
-script('gpxedit', 'L.Control.Locate.min');
-script('gpxedit', 'leaflet-sidebar.min');
-script('gpxedit', 'jquery-ui.min');
-script('gpxedit', 'jquery.mousewheel');
 script('gpxedit', 'detect_timezone');
-script('gpxedit', 'jquery.detect_timezone');
 script('gpxedit', 'moment-timezone-with-data.min');
-script('gpxedit', 'leaflet-geoman');
-//script('gpxedit', 'leaflet.geometryutil');
-script('gpxedit', 'leaflet.snap');
-script('gpxedit', 'Leaflet.LinearMeasurement');
 script('gpxedit', 'gpxedit');
-script('gpxedit', 'leaflet-contextmenu');
-script('gpxedit', 'echarts');
 
 style('gpxedit', 'style');
 style('gpxedit', 'leaflet');
@@ -25,12 +9,12 @@ style('gpxedit', 'L.Control.MousePosition');
 style('gpxedit', 'Control.Geocoder');
 style('gpxedit', 'leaflet-sidebar');
 style('gpxedit', 'Control.MiniMap');
-style('gpxedit', 'jquery-ui.min');
 style('gpxedit', 'font-awesome.min');
 style('gpxedit', 'gpxedit');
-style('gpxedit', 'L.Control.Locate.min');
-style('gpxedit', 'Leaflet.LinearMeasurement');
 style('gpxedit', 'leaflet-geoman');
+style('gpxedit', 'Leaflet.LinearMeasurement');
+// Styles bundled with the npm packages (moved to css/ by the vite build)
+style('gpxedit', 'gpxedit-packages');
 
 ?>
 

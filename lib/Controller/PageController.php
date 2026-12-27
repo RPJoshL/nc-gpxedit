@@ -117,10 +117,8 @@ class PageController extends Controller
         $csp = new ContentSecurityPolicy();
         $csp->addAllowedImageDomain('*')
             ->addAllowedMediaDomain('*')
-            ->addAllowedChildSrcDomain('*')
             ->addAllowedObjectDomain('*')
             ->addAllowedScriptDomain('*')
-            ->allowEvalScript(true)
             ->addAllowedConnectDomain('*');
         $response->setContentSecurityPolicy($csp);
         return $response;

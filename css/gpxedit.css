@@ -1180,16 +1180,29 @@ input[type=checkbox] {
   background-color: var(--color-main-background);
   border-color: var(--color-border);
   box-shadow: none;
+  /** Overwrite nc default button styles so it matches the other items */
 }
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-icon {
   filter: invert(var(--icon-invert));
+  background-color: transparent !important;
+  opacity: 85%;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  margin: 0;
+  min-height: unset;
 }
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-form input {
   background: var(--color-main-background);
   color: var(--color-main-text);
 }
+.leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-form label {
+  display: none;
+}
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-alternatives li {
   border-bottom-color: var(--color-border);
+  padding-inline: 4px;
+  cursor: pointer;
 }
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-alternatives a {
   color: var(--color-main-text);
@@ -1197,6 +1210,10 @@ input[type=checkbox] {
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-alternatives a:hover,
 .leaflet-container .leaflet-control-geocoder .leaflet-control-geocoder-selected {
   background-color: var(--color-background-hover);
+}
+.leaflet-container .leaflet-control-locate-location-arrow {
+  filter: invert(var(--icon-invert));
+  opacity: 85%;
 }
 .leaflet-container .leaflet-control-geocoder-address-context {
   color: var(--color-text-maxcontrast);

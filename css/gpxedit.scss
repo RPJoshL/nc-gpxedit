@@ -1022,8 +1022,17 @@ input[type=checkbox] {
         border-color: var(--color-border);
         box-shadow: none;
 
+        /** Overwrite nc default button styles so it matches the other items */
         .leaflet-control-geocoder-icon {
             filter: invert(var(--icon-invert));
+            background-color: transparent !important;
+            opacity: 85%;
+
+            width: 30px;
+            height: 30px;
+            padding: 0;
+            margin: 0;
+            min-height: unset;
         }
 
         .leaflet-control-geocoder-form input {
@@ -1031,8 +1040,14 @@ input[type=checkbox] {
             color: var(--color-main-text);
         }
 
+        .leaflet-control-geocoder-form label {
+            display: none;
+        }
+
         .leaflet-control-geocoder-alternatives li {
             border-bottom-color: var(--color-border);
+            padding-inline: 4px;
+            cursor: pointer;
         }
 
         .leaflet-control-geocoder-alternatives a {
@@ -1043,6 +1058,11 @@ input[type=checkbox] {
         .leaflet-control-geocoder-selected {
             background-color: var(--color-background-hover);
         }
+    }
+
+    .leaflet-control-locate-location-arrow {
+        filter: invert(var(--icon-invert));
+        opacity: 85%;
     }
 
     .leaflet-control-geocoder-address-context {

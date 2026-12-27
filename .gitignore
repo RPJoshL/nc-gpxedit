@@ -1,3 +1,6 @@
 .idea
 vendor/
 .vscode/
+node_modules/
+js/gpxedit.js
+js/gpxedit.js.map

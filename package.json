@@ -1,0 +1,36 @@
+{
+  "name": "gpxedit",
+  "version": "1.0.0",
+  "description": "[![Build status](https://gitlab.com/eneiluj/gpxedit-oc/badges/master/build.svg)](https://gitlab.com/eneiluj/gpxedit-oc/commits/master) [![Crowdin](https://d322cqt584bo4o.cloudfront.net/gpxedit/localized.svg)](https://crowdin.com/project/gpxedit)",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "tsc && node_modules/vite/bin/vite.js build",
+    "watch": "vite build --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git@git.rpjosh.de:123/RPJosh/nc-gpxedit.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@geoman-io/leaflet-geoman-free": "^2.20.9",
+    "@nextcloud/axios": "^2.6.0",
+    "@nextcloud/dialogs": "^8.0.0",
+    "@nextcloud/l10n": "^4.0.0",
+    "@nextcloud/router": "^3.2.0",
+    "echarts": "^6.1.0",
+    "leaflet": "^1.9.4",
+    "leaflet-control-geocoder": "^42.0.0",
+    "leaflet.locatecontrol": "^0.91.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
